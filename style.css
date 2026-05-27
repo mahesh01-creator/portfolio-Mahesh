@@ -696,7 +696,9 @@ h6,
 .gradient-3 {
     background: linear-gradient(135deg, #f59e0b, #ef4444);
 }
-
+.gradient-4 {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
 .project-info {
     padding: 30px;
     flex-grow: 1;
